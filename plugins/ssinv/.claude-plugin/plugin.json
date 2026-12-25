@@ -1,8 +1,8 @@
 {
   "name": "ssinv",
   "displayName": "투자스터디 발표자료 Export",
-  "version": "0.1.0",
-  "description": "종목명을 넣으면 공시를 모아 발표 기본자료를 만들고 Google Drive에 원본과 정제본으로 저장합니다.",
+  "version": "0.2.0",
+  "description": "종목명을 넣으면 공시·시세·회사 자료·리포트를 모아 30장 목차와 발표 기본자료를 만들고 Google Drive에 원본과 정제본으로 저장합니다.",
   "author": { "name": "Roy-Han-MCP" },
   "repository": "https://github.com/Roy-Han-MCP/ssinv"
 }

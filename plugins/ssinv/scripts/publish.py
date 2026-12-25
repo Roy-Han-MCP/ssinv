@@ -20,8 +20,7 @@ from urllib.parse import quote, unquote
 CONFIG = Path.home() / ".config/ssinv/config.json"
 KEYS = Path.home() / ".config/korea-trade"
 SHARED = ["00_동인형패키지.json", "00_범위.md", "발표본/목차.md", "발표본/기본자료.md",
-          "발표본/공백목록.md", "발표본/보강*.md", "발표본/그림/*.png",
-          "발표본/그림/*_특허_요약.md", "발표본/그림/*_특허_상세.csv", "근거/**/*.md",
+          "발표본/공백목록.md", "발표본/보강*.md", "발표본/그림/*.png", "근거/**/*.md",
           "근거/**/*.csv", "원자료/공시/**/*", "원자료/공시원문/**/*"]
 NOT_SHARED = ["원자료/공시/IR자료/**/*"]
 JUNK = {".DS_Store", "Thumbs.db", "desktop.ini"}
