@@ -21,6 +21,7 @@ argument-hint: 회사명 또는 종목코드
 - `$cli` = `uvx --from "${CLAUDE_PLUGIN_ROOT}/cli" cli-anything-korea-trade`
 - `$scripts` = `${CLAUDE_PLUGIN_ROOT}/scripts` (실행은 `uv run "$scripts/이름.py"`)
 - `$refs` = `${CLAUDE_PLUGIN_ROOT}/skills/export/references`
+- 문서 속 상대 경로(`원자료/…`, `근거/…`)는 모두 종목 폴더 기준이다. **명령은 종목 폴더에서 실행한다.**
 - 웹: 이 세션에서 쓸 수 있는 웹 검색과 브라우저. `ego-browser`가 있으면 로그인된 사이트에 쓴다.
 
 ## 흐름
@@ -105,6 +106,7 @@ uv run "$scripts/publish.py" "<종목 폴더>" --name <회사명>_<오늘 YYYYMM
 - 목차: 본편 장수, 부록 항목 수, 발표자 판단 칸
 - 수집: 채널별 건수, 증권사 수, 받지 못한 자료와 이유, 상충 건수
 - 채움 현황(채움 / 부분 / 공시 없음 / 외부 필요 / 발표자 판단), 검산에 실패한 그림
+- 회원이 브라우저로 직접 받으면 채워지는 자료: 주소, 넣을 폴더(`근거/미확보_목록.md`에서 고른다)
 - 다음에 회원이 할 일. 증권사가 5곳에 못 미치면 "리포트 추가" 방법과 찾아볼 만한 증권사·날짜를 함께 알린다
 
 ## 리포트 추가
