@@ -50,10 +50,16 @@ uvx --from "${CLAUDE_PLUGIN_ROOT}/cli" cli-anything-korea-trade invest credentia
 2. 마이페이지의 일반 인증키만 적은 텍스트 파일을 `~/.config/korea-trade/api.key`로 저장한다. 방법은 위와 같다.
 
 저장한 뒤 실제로 조회되는지 하나씩 확인한다. 방금 신청했다면 키가 적용될 때까지 시간이 걸릴 수 있다.
+출력이 길 수 있으니 오류인지만 보고, 실패한 서비스 이름과 신청 주소를 회원에게 알린다.
 
 ```bash
 uvx --from "${CLAUDE_PLUGIN_ROOT}/cli" cli-anything-korea-trade --json invest fetch dart-company --param corp_code=00126380
 uvx --from "${CLAUDE_PLUGIN_ROOT}/cli" cli-anything-korea-trade --json invest fetch prices --param likeSrtnCd=005930 --param beginBasDt=<7일 전 YYYYMMDD> --param endBasDt=<오늘 YYYYMMDD>
+uvx --from "${CLAUDE_PLUGIN_ROOT}/cli" cli-anything-korea-trade --json invest fetch listings --param likeSrtnCd=005930 --param basDt=<최근 거래일 YYYYMMDD>
+uvx --from "${CLAUDE_PLUGIN_ROOT}/cli" cli-anything-korea-trade --json invest fetch company-subsidiaries --param crno=1301110006246
+uvx --from "${CLAUDE_PLUGIN_ROOT}/cli" cli-anything-korea-trade --json invest fetch financial-summary --param crno=1301110006246
+uvx --from "${CLAUDE_PLUGIN_ROOT}/cli" cli-anything-korea-trade --json invest fetch factories --param cmpnyNm=삼성전자
+uvx --from "${CLAUDE_PLUGIN_ROOT}/cli" cli-anything-korea-trade --json monthly fetch --hs 854232 --start 202601 --end 202601 --key-file ~/.config/korea-trade/api.key
 ```
 
 ## 3. 폴더 세 곳
