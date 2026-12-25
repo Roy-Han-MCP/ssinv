@@ -1,0 +1,4579 @@
+{
+  "schema_version": 1,
+  "retrieved_on": "2026-10-21",
+  "services": [
+    {
+      "id": "factories-estate",
+      "provider": "data-go-kr",
+      "group": "15087611",
+      "title": "한국산업단지공단_공장등록생산정보조회서비스 / 등록공장 목록 생산정보 제공(산업단지명)",
+      "url": "https://apis.data.go.kr/B550624/fctryRegistInfo/getFctryListInIrsttService_v2",
+      "documentation": "https://www.data.go.kr/data/15087611/openapi.do",
+      "guide_sha256": "75aabc4139b5f52b1ea46d7cf665dfa1b99ed887d6a96d49ee3d232c73c9fe17",
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "irsttNm",
+          "description": "산업단지명",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "type",
+          "description": "응답데이터타입(JSON/XML, 기본값:XML)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "factory",
+      "provider": "data-go-kr",
+      "group": "15087611",
+      "title": "한국산업단지공단_공장등록생산정보조회서비스 / 등록공장 목록 생산정보 제공(공장관리번호)",
+      "url": "https://apis.data.go.kr/B550624/fctryRegistInfo/getFctryByFctryManageNoService_v2",
+      "documentation": "https://www.data.go.kr/data/15087611/openapi.do",
+      "guide_sha256": "75aabc4139b5f52b1ea46d7cf665dfa1b99ed887d6a96d49ee3d232c73c9fe17",
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호(기본값:1)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수(기본값:10)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "fctryManageNo",
+          "description": "factoryon.go.kr에서 사용되는 공장관리번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "cmpnyNm",
+          "description": "회사명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "rprsntvNm",
+          "description": "등록된 대표자명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "mainProductCn",
+          "description": "주 생산품 항목",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "adresCode",
+          "description": "법정동코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "adres",
+          "description": "주소 텍스트",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "type",
+          "description": "응답데이터타입(JSON/XML, 기본값:XML)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "factories",
+      "provider": "data-go-kr",
+      "group": "15087611",
+      "title": "한국산업단지공단_공장등록생산정보조회서비스 / 등록공장 목록 생산정보 제공(회사명)",
+      "url": "https://apis.data.go.kr/B550624/fctryRegistInfo/getFctryPrdctnService_v2",
+      "documentation": "https://www.data.go.kr/data/15087611/openapi.do",
+      "guide_sha256": "75aabc4139b5f52b1ea46d7cf665dfa1b99ed887d6a96d49ee3d232c73c9fe17",
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호(기본값:1)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수(기본값:10)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "fctryManageNo",
+          "description": "factoryon.go.kr에서 사용되는 공장관리번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "cmpnyNm",
+          "description": "회사명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "rprsntvNm",
+          "description": "등록된 대표자명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "mainProductCn",
+          "description": "주 생산품 항목",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "adresCode",
+          "description": "법정동코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "adres",
+          "description": "주소 텍스트",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "type",
+          "description": "응답데이터타입(JSON/XML, 기본값:XML)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "financial-income",
+      "provider": "data-go-kr",
+      "group": "15043459",
+      "title": "금융위원회_기업 재무정보 / 손익계산서조회",
+      "url": "https://apis.data.go.kr/1160100/service/GetFinaStatInfoService_V2/getIncoStat_V2",
+      "documentation": "https://www.data.go.kr/data/15043459/openapi.do",
+      "guide_sha256": "076712181a717e4e96b61be2c64473b15728d7ee8b34d1c76d16d7b7b2f0961b",
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "resultType",
+          "description": "결과형식(xml/json)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "crno",
+          "description": "법인등록번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "bizYear",
+          "description": "법인에 대해 법령이 규정한 1회계기간으로서 법인세의 과세기간",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "financial-balance",
+      "provider": "data-go-kr",
+      "group": "15043459",
+      "title": "금융위원회_기업 재무정보 / 재무상태표조회",
+      "url": "https://apis.data.go.kr/1160100/service/GetFinaStatInfoService_V2/getBs_V2",
+      "documentation": "https://www.data.go.kr/data/15043459/openapi.do",
+      "guide_sha256": "076712181a717e4e96b61be2c64473b15728d7ee8b34d1c76d16d7b7b2f0961b",
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "resultType",
+          "description": "결과형식(xml/json)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "crno",
+          "description": "법인등록번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "bizYear",
+          "description": "법인에 대해 법령이 규정한 1회계기간으로서 법인세의 과세기간",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "financial-summary",
+      "provider": "data-go-kr",
+      "group": "15043459",
+      "title": "금융위원회_기업 재무정보 / 요약재무제표조회",
+      "url": "https://apis.data.go.kr/1160100/service/GetFinaStatInfoService_V2/getSummFinaStat_V2",
+      "documentation": "https://www.data.go.kr/data/15043459/openapi.do",
+      "guide_sha256": "076712181a717e4e96b61be2c64473b15728d7ee8b34d1c76d16d7b7b2f0961b",
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "resultType",
+          "description": "결과형식(xml/json)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "crno",
+          "description": "법인등록번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "bizYear",
+          "description": "법인에 대해 법령이 규정한 1회계기간으로서 법인세의 과세기간",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "company-affiliates",
+      "provider": "data-go-kr",
+      "group": "15043184",
+      "title": "금융위원회_기업기본정보 / 계열회사조회",
+      "url": "https://apis.data.go.kr/1160100/service/GetCorpBasicInfoService_V2/getAffiliate_V2",
+      "documentation": "https://www.data.go.kr/data/15043184/openapi.do",
+      "guide_sha256": "630b319204f65e205b11f55f8bbce69bd6e674ffa38156c89ad02dda07826867",
+      "parameters": [
+        {
+          "name": "ServiceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "resultType",
+          "description": "결과형식(xml/json)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "basDt",
+          "description": "작업 또는 거래의 기준이 되는 일자(년월일)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "crno",
+          "description": "법인등록번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "afilCmpyNm",
+          "description": "계열 회사의 이름",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "company-subsidiaries",
+      "provider": "data-go-kr",
+      "group": "15043184",
+      "title": "금융위원회_기업기본정보 / 연결대상종속기업조회",
+      "url": "https://apis.data.go.kr/1160100/service/GetCorpBasicInfoService_V2/getConsSubsComp_V2",
+      "documentation": "https://www.data.go.kr/data/15043184/openapi.do",
+      "guide_sha256": "630b319204f65e205b11f55f8bbce69bd6e674ffa38156c89ad02dda07826867",
+      "parameters": [
+        {
+          "name": "ServiceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "resultType",
+          "description": "결과형식(xml/json)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "basDt",
+          "description": "작업 또는 거래의 기준이 되는 일자(년월일)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "crno",
+          "description": "법인등록번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "sbrdEnpNm",
+          "description": "종속기업(법인과 자본, 계약, 정관 등에 따라 지배를 받는 기업)의 명칭",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "company",
+      "provider": "data-go-kr",
+      "group": "15043184",
+      "title": "금융위원회_기업기본정보 / 기업개요조회",
+      "url": "https://apis.data.go.kr/1160100/service/GetCorpBasicInfoService_V2/getCorpOutline_V2",
+      "documentation": "https://www.data.go.kr/data/15043184/openapi.do",
+      "guide_sha256": "630b319204f65e205b11f55f8bbce69bd6e674ffa38156c89ad02dda07826867",
+      "parameters": [
+        {
+          "name": "ServiceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "resultType",
+          "description": "결과형식(xml/json)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "crno",
+          "description": "법인등록번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "corpNm",
+          "description": "법인(法人)의 명칭",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "listings",
+      "provider": "data-go-kr",
+      "group": "15094775",
+      "title": "금융위원회_KRX상장종목정보 / 종목정보",
+      "url": "https://apis.data.go.kr/1160100/GetKrxListedInfoService_V2/getItemInfo_V2",
+      "documentation": "https://www.data.go.kr/data/15094775/openapi.do",
+      "guide_sha256": "8aa77ed8f7e7fab737ec1d310dd303e3749787bc674824802c695fdea1c402a4",
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "resultType",
+          "description": "구분(xml, json) Default: xml",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "basDt",
+          "description": "검색값과 기준일자가 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginBasDt",
+          "description": "기준일자가 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endBasDt",
+          "description": "기준일자가 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeBasDt",
+          "description": "기준일자값이 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeSrtnCd",
+          "description": "단축코드가 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "isinCd",
+          "description": "검색값과 ISIN코드이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeIsinCd",
+          "description": "ISIN코드가 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "itmsNm",
+          "description": "검색값과 종목명이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeItmsNm",
+          "description": "종목명이 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "crno",
+          "description": "검색값과 법인등록번호가 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "corpNm",
+          "description": "검색값과 법인명이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeCorpNm",
+          "description": "법인명이 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "prices",
+      "provider": "data-go-kr",
+      "group": "15094808",
+      "title": "금융위원회_주식시세정보 / 주식시세",
+      "url": "https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2",
+      "documentation": "https://www.data.go.kr/data/15094808/openapi.do",
+      "guide_sha256": "c531c70da0fc30a8e661516b8747854d41148c4e07c70bb9128ad9f1cb912ab5",
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "resultType",
+          "description": "구분(xml, json) Default: xml",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "basDt",
+          "description": "검색값과 기준일자가 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginBasDt",
+          "description": "기준일자가 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endBasDt",
+          "description": "기준일자가 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeBasDt",
+          "description": "기준일자값이 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeSrtnCd",
+          "description": "단축코드가 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "isinCd",
+          "description": "검색값과 ISIN코드이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeIsinCd",
+          "description": "ISIN코드가 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "itmsNm",
+          "description": "검색값과 종목명이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeItmsNm",
+          "description": "종목명이 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "mrktCls",
+          "description": "검색값과 시장구분이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginVs",
+          "description": "대비가 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endVs",
+          "description": "대비가 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginFltRt",
+          "description": "등락률이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endFltRt",
+          "description": "등락률이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginTrqu",
+          "description": "거래량이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endTrqu",
+          "description": "거래량이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginTrPrc",
+          "description": "거래대금이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endTrPrc",
+          "description": "거래대금이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginLstgStCnt",
+          "description": "상장주식수가 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endLstgStCnt",
+          "description": "상장주식수가 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginMrktTotAmt",
+          "description": "시가총액이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endMrktTotAmt",
+          "description": "시가총액이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "prices-securities",
+      "provider": "data-go-kr",
+      "group": "15094808",
+      "title": "금융위원회_주식시세정보 / 수익증권시세",
+      "url": "https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getSecuritiesPriceInfo_V2",
+      "documentation": "https://www.data.go.kr/data/15094808/openapi.do",
+      "guide_sha256": "c531c70da0fc30a8e661516b8747854d41148c4e07c70bb9128ad9f1cb912ab5",
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "resultType",
+          "description": "구분(xml, json) Default: xml",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "basDt",
+          "description": "검색값과 기준일자가 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginBasDt",
+          "description": "기준일자가 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endBasDt",
+          "description": "기준일자가 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeBasDt",
+          "description": "기준일자값이 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeSrtnCd",
+          "description": "단축코드가 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "isinCd",
+          "description": "검색값과 ISIN코드이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeIsinCd",
+          "description": "ISIN코드가 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "itmsNm",
+          "description": "검색값과 종목명이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeItmsNm",
+          "description": "종목명이 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginVs",
+          "description": "대비가 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endVs",
+          "description": "대비가 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginFltRt",
+          "description": "등락률이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endFltRt",
+          "description": "등락률이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginTrqu",
+          "description": "거래량이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endTrqu",
+          "description": "거래량이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginTrPrc",
+          "description": "거래대금이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endTrPrc",
+          "description": "거래대금이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginStLstgCnt",
+          "description": "상장주식수가 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endStLstgCnt",
+          "description": "상장주식수가 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginMrktTotAmt",
+          "description": "시가총액이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endMrktTotAmt",
+          "description": "시가총액이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "prices-rights",
+      "provider": "data-go-kr",
+      "group": "15094808",
+      "title": "금융위원회_주식시세정보 / 신주인수권증권시세",
+      "url": "https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getPreemptiveRightSecuritiesPriceInfo_V2",
+      "documentation": "https://www.data.go.kr/data/15094808/openapi.do",
+      "guide_sha256": "c531c70da0fc30a8e661516b8747854d41148c4e07c70bb9128ad9f1cb912ab5",
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "resultType",
+          "description": "구분(xml, json) Default: xml",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "basDt",
+          "description": "검색값과 기준일자가 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginBasDt",
+          "description": "기준일자가 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endBasDt",
+          "description": "기준일자가 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeBasDt",
+          "description": "기준일자값이 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeSrtnCd",
+          "description": "단축코드가 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "isinCd",
+          "description": "검색값과 ISIN코드이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeIsinCd",
+          "description": "ISIN코드가 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "itmsNm",
+          "description": "검색값과 종목명이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeItmsNm",
+          "description": "종목명이 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "mrktCtg",
+          "description": "검색값과 시장구분이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginVs",
+          "description": "대비가 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endVs",
+          "description": "대비가 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginFltRt",
+          "description": "등락률이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endFltRt",
+          "description": "등락률이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginTrqu",
+          "description": "거래량이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endTrqu",
+          "description": "거래량이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginTrPrc",
+          "description": "거래대금이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endTrPrc",
+          "description": "거래대금이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginMrktTotAmt",
+          "description": "시가총액이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endMrktTotAmt",
+          "description": "시가총액이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginLstgScrtCnt",
+          "description": "상장증권수가 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endLstgScrtCnt",
+          "description": "상장증권수가 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likePurRgtScrtItmsCd",
+          "description": "목적주권_종목코드가 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "purRgtScrtItmsNm",
+          "description": "검색값과 목적주권_종목명이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likePurRgtScrtItmsNm",
+          "description": "목적주권_종목명이 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "prices-certificates",
+      "provider": "data-go-kr",
+      "group": "15094808",
+      "title": "금융위원회_주식시세정보 / 신주인수권증서시세",
+      "url": "https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getPreemptiveRightCertificatePriceInfo_V2",
+      "documentation": "https://www.data.go.kr/data/15094808/openapi.do",
+      "guide_sha256": "c531c70da0fc30a8e661516b8747854d41148c4e07c70bb9128ad9f1cb912ab5",
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "resultType",
+          "description": "구분(xml, json) Default: xml",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "basDt",
+          "description": "검색값과 기준일자가 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginBasDt",
+          "description": "기준일자가 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endBasDt",
+          "description": "기준일자가 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeBasDt",
+          "description": "기준일자값이 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeSrtnCd",
+          "description": "단축코드가 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "isinCd",
+          "description": "검색값과 ISIN코드이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeIsinCd",
+          "description": "ISIN코드가 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "itmsNm",
+          "description": "검색값과 종목명이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likeItmsNm",
+          "description": "종목명이 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "mrktCtg",
+          "description": "검색값과 종목명이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginVs",
+          "description": "대비가 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endVs",
+          "description": "대비가 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginFltRt",
+          "description": "등락률이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endFltRt",
+          "description": "등락률이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginTrqu",
+          "description": "거래량이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endTrqu",
+          "description": "거래량이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginTrPrc",
+          "description": "거래대금이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endTrPrc",
+          "description": "거래대금이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "beginMrktTotAmt",
+          "description": "시가총액이 검색값보다 크거나 같은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "endMrktTotAmt",
+          "description": "시가총액이 검색값보다 작은 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likePurRgtScrtItmsCd",
+          "description": "목적주권_종목코드가 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "purRgtScrtItmsNm",
+          "description": "검색값과 목적주권_종목명이 일치하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "likePurRgtScrtItmsNm",
+          "description": "목적주권_종목명이 검색값을 포함하는 데이터를 검색",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dividends",
+      "provider": "data-go-kr",
+      "group": "15043284",
+      "title": "금융위원회_주식배당정보 / 배당정보조회",
+      "url": "https://apis.data.go.kr/1160100/GetStocDiviInfoService_V2/getDiviInfo_V2",
+      "documentation": "https://www.data.go.kr/data/15043284/openapi.do",
+      "guide_sha256": "48d6163740d342a6adbebff51940dbdb7ddbf7bc303889bd40d9b9efae2be76c",
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "resultType",
+          "description": "결과형식(xml/json)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "basDt",
+          "description": "작업 또는 거래의 기준이 되는 일자(년월일)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "crno",
+          "description": "법인등록번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "stckIssuCmpyNm",
+          "description": "주식발행사의 명칭",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-list",
+      "provider": "dart",
+      "group": "DS001",
+      "title": "공시검색",
+      "url": "https://opendart.fss.or.kr/api/list.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001",
+      "guide_sha256": "63bc4e286e14bdb0ece90cbd1f0ab474de6367cea8b4240804d32263e2492ec3",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": false,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": false,
+          "type": "STRING(8)",
+          "description": "시작일: 검색시작 접수일자(YYYYMMDD) 1) 기본값 : 종료일(end_de) 2) 고유번호(corp_code)가 없는 경우 검색기간은 3개월로 제한"
+        },
+        {
+          "name": "end_de",
+          "required": false,
+          "type": "STRING(8)",
+          "description": "종료일: 검색종료 접수일자(YYYYMMDD) ※ 일자를 지정하지 않을 경우 당일 기준으로 조회"
+        },
+        {
+          "name": "last_reprt_at",
+          "required": false,
+          "type": "STRING(1)",
+          "description": "최종보고서 검색여부: 최종보고서만 검색여부(Y or N) 1) 기본값: N (N지정시 정정보고서를 포함한 제출 보고서 전체를 검색함)"
+        },
+        {
+          "name": "pblntf_ty",
+          "required": false,
+          "type": "STRING(1)",
+          "description": "공시유형: A : 정기공시 B : 주요사항보고 C : 발행공시 D : 지분공시 E : 기타공시 F : 외부감사관련 G : 펀드공시 H : 자산유동화 I : 거래소공시 J : 공정위공시"
+        },
+        {
+          "name": "pblntf_detail_ty",
+          "required": false,
+          "type": "STRING(4)",
+          "description": "공시상세유형: (※ 상세 유형 참조 : pblntf_detail_ty)"
+        },
+        {
+          "name": "corp_cls",
+          "required": false,
+          "type": "STRING(1)",
+          "description": "법인구분: 법인구분 : Y(유가), K(코스닥), N(코넥스), E(기타) ※ 없으면 전체조회, 복수조건 불가"
+        },
+        {
+          "name": "sort",
+          "required": false,
+          "type": "STRING(4)",
+          "description": "정렬: 접수일자: date 회사명 : crp 보고서명 : rpt ※ 기본값 : date"
+        },
+        {
+          "name": "sort_mth",
+          "required": false,
+          "type": "STRING(4)",
+          "description": "정렬방법: 오름차순(asc), 내림차순(desc) ※ 기본값 : desc"
+        },
+        {
+          "name": "page_no",
+          "required": false,
+          "type": "STRING(5)",
+          "description": "페이지 번호: 페이지 번호(1~n) 기본값 : 1"
+        },
+        {
+          "name": "page_count",
+          "required": false,
+          "type": "STRING(3)",
+          "description": "페이지 별 건수: 페이지당 건수(1~100) 기본값 : 10, 최대값 : 100"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-company",
+      "provider": "dart",
+      "group": "DS001",
+      "title": "기업개황",
+      "url": "https://opendart.fss.or.kr/api/company.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019002",
+      "guide_sha256": "4e3565fb79920ad4c362a36e18e78fc6aca0513431c6f60af738d07f1d265cec",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-document",
+      "provider": "dart",
+      "group": "DS001",
+      "title": "공시서류원본파일",
+      "url": "https://opendart.fss.or.kr/api/document.xml",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019003",
+      "guide_sha256": "2252614de7282ff2d0fe95f36109d058926211adfca521e346bc40f93e464b6e",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "rcept_no",
+          "required": true,
+          "type": "STRING(14)",
+          "description": "접수번호: 접수번호"
+        }
+      ],
+      "binary": true
+    },
+    {
+      "id": "dart-irdsSttus",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "증자(감자) 현황",
+      "url": "https://opendart.fss.or.kr/api/irdsSttus.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2019004",
+      "guide_sha256": "1c51648d179ff1dacd10334d7f60b8b2a8c467beea98be838a8fdc19e9899699",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-alotMatter",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "배당에 관한 사항",
+      "url": "https://opendart.fss.or.kr/api/alotMatter.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2019005",
+      "guide_sha256": "b3ed7adf19758595e74e419122757ec4d083d2e93bd0871184ba66dfe48df651",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-tesstkAcqsDspsSttus",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "자기주식 취득 및 처분 현황",
+      "url": "https://opendart.fss.or.kr/api/tesstkAcqsDspsSttus.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2019006",
+      "guide_sha256": "8a4947170ac468dac77edeed1a7a27cf104ce836128b2499eb2d35832f974e0b",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-hyslrSttus",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "최대주주 현황",
+      "url": "https://opendart.fss.or.kr/api/hyslrSttus.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2019007",
+      "guide_sha256": "9499c45ee919da96a2f4b0717d68ec43d6cfb6e9215bf2aac21c5b01167c615f",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-hyslrChgSttus",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "최대주주 변동현황",
+      "url": "https://opendart.fss.or.kr/api/hyslrChgSttus.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2019008",
+      "guide_sha256": "e5c3f4e5c3ef3b16bc27543ccbd05be3cabf2f053be4c0af87fd7a7995cc6a30",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-mrhlSttus",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "소액주주 현황",
+      "url": "https://opendart.fss.or.kr/api/mrhlSttus.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2019009",
+      "guide_sha256": "30fd49b10bd8ae617997ec19e4ba226595c220ab9d27295911347cfc37e298f7",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-exctvSttus",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "임원 현황",
+      "url": "https://opendart.fss.or.kr/api/exctvSttus.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2019010",
+      "guide_sha256": "28b6398dadadf8f0b1d00d2edd03df768151ad22b4c5b012a6aa59d7e81bfdba",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-empSttus",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "직원 현황",
+      "url": "https://opendart.fss.or.kr/api/empSttus.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2019011",
+      "guide_sha256": "dc3f226fb228ac9b86dfec6777bd04587c4856df54a3232846bdaed1ab6640b0",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-hmvAuditIndvdlBySttus",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "이사·감사의 개인별 보수현황(5억원 이상)",
+      "url": "https://opendart.fss.or.kr/api/hmvAuditIndvdlBySttus.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2019012",
+      "guide_sha256": "b297eb36b2481b79426a67aa172324dabbaa0d155adec302a44fe6d614321919",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-hmvAuditAllSttus",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "이사·감사 전체의 보수현황(보수지급금액 - 이사·감사 전체)",
+      "url": "https://opendart.fss.or.kr/api/hmvAuditAllSttus.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2019013",
+      "guide_sha256": "ef5699cff2cfb1ac393309af179266a80bde54c30cea943883d0786408b460e6",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-indvdlByPay",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "개인별 보수지급 금액(5억이상 상위5인)",
+      "url": "https://opendart.fss.or.kr/api/indvdlByPay.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2019014",
+      "guide_sha256": "b8d7fcf1cc895a02ed0d73424d7384c0df82e4839a19efced52562242cf1e028",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-otrCprInvstmntSttus",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "타법인 출자현황",
+      "url": "https://opendart.fss.or.kr/api/otrCprInvstmntSttus.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2019015",
+      "guide_sha256": "a5016f340b7524d92dcbbcc742bb032ecd201c85a324ac86143c6a200b0ac294",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-fnlttSinglAcnt",
+      "provider": "dart",
+      "group": "DS003",
+      "title": "단일회사 주요계정",
+      "url": "https://opendart.fss.or.kr/api/fnlttSinglAcnt.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS003&apiId=2019016",
+      "guide_sha256": "6d9da1ed10aca49bc24bb518f3ecf44845c83e9c50e738802175b08710bdcf5a",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-fnlttMultiAcnt",
+      "provider": "dart",
+      "group": "DS003",
+      "title": "다중회사 주요계정",
+      "url": "https://opendart.fss.or.kr/api/fnlttMultiAcnt.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS003&apiId=2019017",
+      "guide_sha256": "71e76bb7996c77eab90e322580a0afe9b4257b359d2a95b90beb562e3e7ebe82",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-corpCode",
+      "provider": "dart",
+      "group": "DS001",
+      "title": "고유번호",
+      "url": "https://opendart.fss.or.kr/api/corpCode.xml",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019018",
+      "guide_sha256": "100b19b57d02dba1715d8b8394d613cd137104747bf7c35cb69c7e0c73b59d49",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        }
+      ],
+      "binary": true
+    },
+    {
+      "id": "dart-fnlttXbrl",
+      "provider": "dart",
+      "group": "DS003",
+      "title": "재무제표 원본파일(XBRL)",
+      "url": "https://opendart.fss.or.kr/api/fnlttXbrl.xml",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS003&apiId=2019019",
+      "guide_sha256": "4af21c557f753c67a5ba8f2eacaa82791387521db0c3b9278e73daa38138cb9b",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "rcept_no",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "접수번호: 접수번호 ※ 조회방법 : 공시검색API 호출 > 응답요청 값 rcept_no 추출"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": true
+    },
+    {
+      "id": "dart-fnlttSinglAcntAll",
+      "provider": "dart",
+      "group": "DS003",
+      "title": "단일회사 전체 재무제표",
+      "url": "https://opendart.fss.or.kr/api/fnlttSinglAcntAll.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS003&apiId=2019020",
+      "guide_sha256": "c43e364f1948957f400a1a93a68c505ad8b2ab8c75593bcfc21cb868e5af140d",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        },
+        {
+          "name": "fs_div",
+          "required": true,
+          "type": "STRING(3)",
+          "description": "개별/연결구분: OFS:재무제표, CFS:연결재무제표"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-majorstock",
+      "provider": "dart",
+      "group": "DS004",
+      "title": "대량보유 상황보고",
+      "url": "https://opendart.fss.or.kr/api/majorstock.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS004&apiId=2019021",
+      "guide_sha256": "e875a550c1798166d5a2d62daadb0601bb05ea080c3133d109eb1ae69641d080",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-elestock",
+      "provider": "dart",
+      "group": "DS004",
+      "title": "임원ㆍ주요주주 소유보고",
+      "url": "https://opendart.fss.or.kr/api/elestock.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS004&apiId=2019022",
+      "guide_sha256": "f4ce825198774ee0973144ef5eb8da3c1b6a595a619ceb62edcc7a04e2ea4b72",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-xbrlTaxonomy",
+      "provider": "dart",
+      "group": "DS003",
+      "title": "XBRL택사노미재무제표양식",
+      "url": "https://opendart.fss.or.kr/api/xbrlTaxonomy.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS003&apiId=2020001",
+      "guide_sha256": "d11db5659732f6599cdb740b635c7cad394a995dd711a0b3846bc15c7ab60282",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "sj_div",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "재무제표구분: (※재무제표구분 참조)"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-stockTotqySttus",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "주식의 총수 현황",
+      "url": "https://opendart.fss.or.kr/api/stockTotqySttus.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020002",
+      "guide_sha256": "bdc6befac07d2ff5e20d0f4f38460bac92fd9b62029c0d62beaff13105958cf8",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-detScritsIsuAcmslt",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "채무증권 발행실적",
+      "url": "https://opendart.fss.or.kr/api/detScritsIsuAcmslt.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020003",
+      "guide_sha256": "2dda0d9f17fffafdfbc9702be2f30e45e8b063f321523733fa6e5e7f50499441",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-entrprsBilScritsNrdmpBlce",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "기업어음증권 미상환 잔액",
+      "url": "https://opendart.fss.or.kr/api/entrprsBilScritsNrdmpBlce.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020004",
+      "guide_sha256": "2238326a26c25548e8b66bcc22b39fca7c174d265456d79c94f938823f4dd336",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-srtpdPsndbtNrdmpBlce",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "단기사채 미상환 잔액",
+      "url": "https://opendart.fss.or.kr/api/srtpdPsndbtNrdmpBlce.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020005",
+      "guide_sha256": "fd9fb624f9cda358b612d3f2cf5fa6c32d8130adfc3c14d217d32b02249b97cd",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-cprndNrdmpBlce",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "회사채 미상환 잔액",
+      "url": "https://opendart.fss.or.kr/api/cprndNrdmpBlce.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020006",
+      "guide_sha256": "6a026c1321733165ba9296296256400eec1e3a8999b765dbdbf07715842799f7",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-newCaplScritsNrdmpBlce",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "신종자본증권 미상환 잔액",
+      "url": "https://opendart.fss.or.kr/api/newCaplScritsNrdmpBlce.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020007",
+      "guide_sha256": "73bdecc81f97a603a285c0abab85b5a1e574d00318f785e7025d5884e8f4b9c1",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-cndlCaplScritsNrdmpBlce",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "조건부 자본증권 미상환 잔액",
+      "url": "https://opendart.fss.or.kr/api/cndlCaplScritsNrdmpBlce.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020008",
+      "guide_sha256": "167589030c26958b0d054661a6e2e6435d96b1202781180c3d6bc11442e840f3",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-accnutAdtorNmNdAdtOpinion",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "회계감사인의 명칭 및 감사의견",
+      "url": "https://opendart.fss.or.kr/api/accnutAdtorNmNdAdtOpinion.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020009",
+      "guide_sha256": "6c81e3d8c36f83b97e6072cc6c016d1bf2d9173732aee635678aaed0b51ce3f5",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-adtServcCnclsSttus",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "감사용역체결현황",
+      "url": "https://opendart.fss.or.kr/api/adtServcCnclsSttus.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020010",
+      "guide_sha256": "61e0bb75ae44b3f3b1272b2822aa973a53665c20269020686d271abbc9a08234",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-accnutAdtorNonAdtServcCnclsSttus",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "회계감사인과의 비감사용역 계약체결 현황",
+      "url": "https://opendart.fss.or.kr/api/accnutAdtorNonAdtServcCnclsSttus.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020011",
+      "guide_sha256": "e27f35c6d26035abca00573ea8005364a83c621a76d5931a2c0fb48aae038490",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-outcmpnyDrctrNdChangeSttus",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "독립(사외)이사 및 그 변동현황",
+      "url": "https://opendart.fss.or.kr/api/outcmpnyDrctrNdChangeSttus.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020012",
+      "guide_sha256": "28e65c9f44c740fd19c9c50a8ead58f442606a807775c90c428ed733dcc890bd",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-unrstExctvMendngSttus",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "미등기임원 보수현황",
+      "url": "https://opendart.fss.or.kr/api/unrstExctvMendngSttus.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020013",
+      "guide_sha256": "20054ded3e31962d73bbd400650189de5459417834c802a5840dbe900cf0f6a1",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-drctrAdtAllMendngSttusGmtsckConfmAmount",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "이사·감사 전체의 보수현황(주주총회 승인금액)",
+      "url": "https://opendart.fss.or.kr/api/drctrAdtAllMendngSttusGmtsckConfmAmount.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020014",
+      "guide_sha256": "91b883b47fe208c489300af58a570e3a2850a21491c66d63e5e9980ee86f29db",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-drctrAdtAllMendngSttusMendngPymntamtTyCl",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "이사·감사 전체의 보수현황(보수지급금액 - 유형별)",
+      "url": "https://opendart.fss.or.kr/api/drctrAdtAllMendngSttusMendngPymntamtTyCl.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020015",
+      "guide_sha256": "ba8fb1713364ae6666d500b2464ecbfffad15591a58922b6fc40a8aaed187d48",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-pssrpCptalUseDtls",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "공모자금의 사용내역",
+      "url": "https://opendart.fss.or.kr/api/pssrpCptalUseDtls.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020016",
+      "guide_sha256": "44486022685c0762bcb0e32b6e7f166486d971273694bdd699ecde501ced1548",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-prvsrpCptalUseDtls",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "사모자금의 사용내역",
+      "url": "https://opendart.fss.or.kr/api/prvsrpCptalUseDtls.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2020017",
+      "guide_sha256": "f92cab5aaa8ddb09e9ec8237abb8c9e971b87f69a5b8c89529ff45a49f2fd1b5",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(1)",
+          "description": "사업연도: 사업연도(4자리) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-astInhtrfEtcPtbkOpt",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "자산양수도(기타), 풋백옵션",
+      "url": "https://opendart.fss.or.kr/api/astInhtrfEtcPtbkOpt.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020018",
+      "guide_sha256": "ce03a4caac7b13cc41c850503d1e09710df7f28730fbfb97032003422d2f02dd",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-dfOcr",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "부도발생",
+      "url": "https://opendart.fss.or.kr/api/dfOcr.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020019",
+      "guide_sha256": "8fa32b0010a8dc3fdcd681b986b9b22b56e205034ba7f50b4a50520c2bb73dfc",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-bsnSp",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "영업정지",
+      "url": "https://opendart.fss.or.kr/api/bsnSp.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020020",
+      "guide_sha256": "7ab0e256145ca31c68db22d0d3c79fb917ade94416461fae0304e203bb858014",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-ctrcvsBgrq",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "회생절차 개시신청",
+      "url": "https://opendart.fss.or.kr/api/ctrcvsBgrq.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020021",
+      "guide_sha256": "418483457674525669976a2afd1029cc7094d4d5b39124d81e934ceccfe4718a",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-dsRsOcr",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "해산사유 발생",
+      "url": "https://opendart.fss.or.kr/api/dsRsOcr.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020022",
+      "guide_sha256": "29ce292a567c9e9e4929a1091a711e9778b23c3d60c9bd49d8301f0cab830d8f",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-piicDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "유상증자 결정",
+      "url": "https://opendart.fss.or.kr/api/piicDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020023",
+      "guide_sha256": "a47aa3c1c33ff1bae860197a2bec8ef4e381f27702fabdb06cf3ff6346a502e5",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-fricDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "무상증자 결정",
+      "url": "https://opendart.fss.or.kr/api/fricDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020024",
+      "guide_sha256": "2cbf9eb19724e3740071698cce5e76d185ee1006ae90800740a6bb4ecce9fa90",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-pifricDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "유무상증자 결정",
+      "url": "https://opendart.fss.or.kr/api/pifricDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020025",
+      "guide_sha256": "09d53110088b5a0d5e99dcc2aa013b9a7d4906a39f0bea14cfb3da914fac26e3",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-crDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "감자 결정",
+      "url": "https://opendart.fss.or.kr/api/crDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020026",
+      "guide_sha256": "0318607852c7a18f3399f20fb5969f61ae11f3cc0adc4662ee424f556063e7d7",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-bnkMngtPcbg",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "채권은행 등의 관리절차 개시",
+      "url": "https://opendart.fss.or.kr/api/bnkMngtPcbg.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020027",
+      "guide_sha256": "3d6d2dc96567fb2bcfb0a80a89351819eb87d91d6a64f18c4944c49e0d0faf56",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-lwstLg",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "소송 등의 제기",
+      "url": "https://opendart.fss.or.kr/api/lwstLg.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020028",
+      "guide_sha256": "6da12fda65a6ab751ddc5713cc790035b86d3a80f5f488cafad8e03fe01fd82e",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-ovLstDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "해외 증권시장 주권등 상장 결정",
+      "url": "https://opendart.fss.or.kr/api/ovLstDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020029",
+      "guide_sha256": "a00ebaf856dbacfce3a4981f3d91230da85bc42b8d3ce19c98b018616327ccef",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-ovDlstDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "해외 증권시장 주권등 상장폐지 결정",
+      "url": "https://opendart.fss.or.kr/api/ovDlstDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020030",
+      "guide_sha256": "99aa557b24ecafce672b779ba67f39e840daf499bcf2800ac05ca86347cc27c7",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-ovLst",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "해외 증권시장 주권등 상장",
+      "url": "https://opendart.fss.or.kr/api/ovLst.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020031",
+      "guide_sha256": "06670487f7cebb9c1bc1e61a402e1f0bee18643a76d12ec6a7f7b4f5824ce9db",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-ovDlst",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "해외 증권시장 주권등 상장폐지",
+      "url": "https://opendart.fss.or.kr/api/ovDlst.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020032",
+      "guide_sha256": "a2b24edd1c7022e6c418bb413acd30b68053794754c87be6832c7a250b37f035",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-cvbdIsDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "전환사채권 발행결정",
+      "url": "https://opendart.fss.or.kr/api/cvbdIsDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020033",
+      "guide_sha256": "76e4fe4c6fb552af6f16c555b2ef1f151c3fedcf671027099b390711e13240cf",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-bdwtIsDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "신주인수권부사채권 발행결정",
+      "url": "https://opendart.fss.or.kr/api/bdwtIsDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020034",
+      "guide_sha256": "21ee476b73d9f9bc9ff7004a151cfdf02d295aa987406b7cd0c2615043eaeaec",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-exbdIsDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "교환사채권 발행결정",
+      "url": "https://opendart.fss.or.kr/api/exbdIsDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020035",
+      "guide_sha256": "9f07ebe974385bb2f1fe0e73e52ad30efb9dd99dcb1fa7f8958bcc9432ab418e",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-bnkMngtPcsp",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "채권은행 등의 관리절차 중단",
+      "url": "https://opendart.fss.or.kr/api/bnkMngtPcsp.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020036",
+      "guide_sha256": "d141b9aa5b673ea4cef0f964e0e1ce2edb1553360b764f1d76861a7676a9d757",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-wdCocobdIsDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "상각형 조건부자본증권 발행결정",
+      "url": "https://opendart.fss.or.kr/api/wdCocobdIsDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020037",
+      "guide_sha256": "9788ae2c690c7fdfb306c25bab38ec85afb517a31f97052cf4ac2d099b1213a8",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-tsstkAqDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "자기주식 취득 결정",
+      "url": "https://opendart.fss.or.kr/api/tsstkAqDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020038",
+      "guide_sha256": "0237465a7dfd0788760944e4eefc06c0c3f6ff783564e70844228be889c0c447",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-tsstkDpDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "자기주식 처분 결정",
+      "url": "https://opendart.fss.or.kr/api/tsstkDpDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020039",
+      "guide_sha256": "de2072ac5c029ebc60787b2bfe19ecd6deab33cd4b1ca3cc742e714d7b39a24c",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-tsstkAqTrctrCnsDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "자기주식취득 신탁계약 체결 결정",
+      "url": "https://opendart.fss.or.kr/api/tsstkAqTrctrCnsDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020040",
+      "guide_sha256": "1a42402f3b015f0c91ba7879847401098f424b4546b307a28853dae1460d97bb",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-tsstkAqTrctrCcDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "자기주식취득 신탁계약 해지 결정",
+      "url": "https://opendart.fss.or.kr/api/tsstkAqTrctrCcDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020041",
+      "guide_sha256": "a8543e9c506fccaf717f1ef5b669960eb37d157ebb60f2b2ce25bc0b744f889c",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-bsnInhDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "영업양수 결정",
+      "url": "https://opendart.fss.or.kr/api/bsnInhDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020042",
+      "guide_sha256": "6f82dde22cdb6f17ede609a1d3206d54ff25ee737fc1043159bd9547ccf2c3e9",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-bsnTrfDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "영업양도 결정",
+      "url": "https://opendart.fss.or.kr/api/bsnTrfDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020043",
+      "guide_sha256": "91c199587b882988e52ae37aeb288d8501318841d756be4760962ac10afbe836",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-tgastInhDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "유형자산 양수 결정",
+      "url": "https://opendart.fss.or.kr/api/tgastInhDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020044",
+      "guide_sha256": "ac46667afdeebe19dd024e57ddc7d665f1a216ce382c89c2e0bf7036099ef729",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-tgastTrfDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "유형자산 양도 결정",
+      "url": "https://opendart.fss.or.kr/api/tgastTrfDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020045",
+      "guide_sha256": "106646b1ad392fc44252847c1a0318550d78b9c348e6574001f710c2acd6aa35",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-otcprStkInvscrInhDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "타법인 주식 및 출자증권 양수결정",
+      "url": "https://opendart.fss.or.kr/api/otcprStkInvscrInhDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020046",
+      "guide_sha256": "f6c2f6b545675005ceae28dee55d04d61e745698f44fad3bb9af9ca6e3f38583",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-otcprStkInvscrTrfDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "타법인 주식 및 출자증권 양도결정",
+      "url": "https://opendart.fss.or.kr/api/otcprStkInvscrTrfDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020047",
+      "guide_sha256": "7c1b12800a381f7aac8d57b853363fc955ad983df7d7293136e5b655a3c37f65",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-stkrtbdInhDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "주권 관련 사채권 양수 결정",
+      "url": "https://opendart.fss.or.kr/api/stkrtbdInhDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020048",
+      "guide_sha256": "35d99c1fbd40f6634dbf6644edf18fd30d6775f01339fdbd989534bdec3e74e0",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-stkrtbdTrfDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "주권 관련 사채권 양도 결정",
+      "url": "https://opendart.fss.or.kr/api/stkrtbdTrfDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020049",
+      "guide_sha256": "e7fa190af411e48be59f2884d813944ea640b6e37cacaf21c19b2c8652d8ea0e",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-cmpMgDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "회사합병 결정",
+      "url": "https://opendart.fss.or.kr/api/cmpMgDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020050",
+      "guide_sha256": "a93c8de2bbdd69db711eacacc0ec8653bd97e6ad63a7fcebf83eaeaaf11bffeb",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-cmpDvDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "회사분할 결정",
+      "url": "https://opendart.fss.or.kr/api/cmpDvDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020051",
+      "guide_sha256": "5506b6e7a7608403a6d279919f5d1fe0c8f0ff5c9206f79c51e6d0db7e930949",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-cmpDvmgDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "회사분할합병 결정",
+      "url": "https://opendart.fss.or.kr/api/cmpDvmgDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020052",
+      "guide_sha256": "c7bc13e6f3a7e1634743dd9874c1fca5af0830f9b4343f370a19c1a2f7587bfe",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-stkExtrDecsn",
+      "provider": "dart",
+      "group": "DS005",
+      "title": "주식교환·이전 결정",
+      "url": "https://opendart.fss.or.kr/api/stkExtrDecsn.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS005&apiId=2020053",
+      "guide_sha256": "e37fd0f69fdc272a5fc60524ee230833f9f1754ceccb302befc4376b068c1f83",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-estkRs",
+      "provider": "dart",
+      "group": "DS006",
+      "title": "지분증권",
+      "url": "https://opendart.fss.or.kr/api/estkRs.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS006&apiId=2020054",
+      "guide_sha256": "d901617c51982af6b1f3ef8b48bff75e10fe856808e228c57a0b39e30a96af11",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-bdRs",
+      "provider": "dart",
+      "group": "DS006",
+      "title": "채무증권",
+      "url": "https://opendart.fss.or.kr/api/bdRs.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS006&apiId=2020055",
+      "guide_sha256": "5dd9ca2f439e5c961b8a4a244f421ad653eb759dab535f27adf63603ebc02a77",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-stkdpRs",
+      "provider": "dart",
+      "group": "DS006",
+      "title": "증권예탁증권",
+      "url": "https://opendart.fss.or.kr/api/stkdpRs.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS006&apiId=2020056",
+      "guide_sha256": "c0a760ecaa9835f7245615b53cb7488473cecd5fec510b24017f2014199dbb65",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-mgRs",
+      "provider": "dart",
+      "group": "DS006",
+      "title": "합병",
+      "url": "https://opendart.fss.or.kr/api/mgRs.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS006&apiId=2020057",
+      "guide_sha256": "669f2f8e23f5141ec6b238f89a0f1c0acc285321a83dd2a832dce5874a8bfcd5",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-extrRs",
+      "provider": "dart",
+      "group": "DS006",
+      "title": "주식의포괄적교환·이전",
+      "url": "https://opendart.fss.or.kr/api/extrRs.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS006&apiId=2020058",
+      "guide_sha256": "7b40dbee8f0378afb7b356d74f26cb6c563e0a4151868d42377ac140798c14b8",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-dvRs",
+      "provider": "dart",
+      "group": "DS006",
+      "title": "분할",
+      "url": "https://opendart.fss.or.kr/api/dvRs.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS006&apiId=2020059",
+      "guide_sha256": "1632276fdd0c451ea42b07c34f10c1b578a5c1a6989500bbf7ec00a696f1b39a",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bgn_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "시작일(최초접수일): 검색시작 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        },
+        {
+          "name": "end_de",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "종료일(최초접수일): 검색종료 접수일자(YYYYMMDD) ※ 2015년 이후 부터 정보제공"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-fnlttSinglIndx",
+      "provider": "dart",
+      "group": "DS003",
+      "title": "단일회사 주요 재무지표",
+      "url": "https://opendart.fss.or.kr/api/fnlttSinglIndx.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS003&apiId=2022001",
+      "guide_sha256": "997e66a007a5841c6621f3edf70e5b5d8f884f256749d8a20895b5d6f076d5a8",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2023년 3분기 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        },
+        {
+          "name": "idx_cl_code",
+          "required": true,
+          "type": "STRING(7)",
+          "description": "지표분류코드: 수익성지표 : M210000 안정성지표 : M220000 성장성지표 : M230000 활동성지표 : M240000"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-fnlttCmpnyIndx",
+      "provider": "dart",
+      "group": "DS003",
+      "title": "다중회사 주요 재무지표",
+      "url": "https://opendart.fss.or.kr/api/fnlttCmpnyIndx.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS003&apiId=2022002",
+      "guide_sha256": "6b56bbc7210fd64bdd41718f882efc3a98900295ab877b4637f3597030a7cd61",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2023년 3분기 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        },
+        {
+          "name": "idx_cl_code",
+          "required": true,
+          "type": "STRING(7)",
+          "description": "지표분류코드: 수익성지표 : M210000 안정성지표 : M220000 성장성지표 : M230000 활동성지표 : M240000"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-hmvAuditIndvdlBySttusV2",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "이사·감사의 개인별 보수현황(5억원 이상) (Ver 2.0)",
+      "url": "https://opendart.fss.or.kr/api/hmvAuditIndvdlBySttusV2.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2026001",
+      "guide_sha256": "78cb0639a5ae65f35856ba1bc41f3cb1bc2fcee7abd0d3f97275a1ad5c1fa7f4",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2026년 5월 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    },
+    {
+      "id": "dart-indvdlByPayV2",
+      "provider": "dart",
+      "group": "DS002",
+      "title": "개인별 보수지급 금액(5억이상 상위5인) (Ver 2.0)",
+      "url": "https://opendart.fss.or.kr/api/indvdlByPayV2.json",
+      "documentation": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2026002",
+      "guide_sha256": "84c62dbc587394f6b4691a658d91a3cd226cf45782f347d033811fcdd311f036",
+      "parameters": [
+        {
+          "name": "crtfc_key",
+          "required": true,
+          "type": "STRING(40)",
+          "description": "API 인증키: 발급받은 인증키(40자리)"
+        },
+        {
+          "name": "corp_code",
+          "required": true,
+          "type": "STRING(8)",
+          "description": "고유번호: 공시대상회사의 고유번호(8자리) ※ 개발가이드 > 공시정보 > 고유번호 참고"
+        },
+        {
+          "name": "bsns_year",
+          "required": true,
+          "type": "STRING(4)",
+          "description": "사업연도: 사업연도(4자리) ※ 2026년 5월 이후 부터 정보제공"
+        },
+        {
+          "name": "reprt_code",
+          "required": true,
+          "type": "STRING(5)",
+          "description": "보고서 코드: 1분기보고서 : 11013 반기보고서 : 11012 3분기보고서 : 11014 사업보고서 : 11011"
+        }
+      ],
+      "binary": false
+    }
+  ]
+}

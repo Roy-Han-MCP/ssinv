@@ -1,0 +1,12 @@
+{
+  "name": "ssinv",
+  "description": "투자스터디 회원용 Claude Code 플러그인",
+  "owner": { "name": "Roy-Han-MCP" },
+  "plugins": [
+    {
+      "name": "ssinv",
+      "source": "./plugins/ssinv",
+      "description": "종목 발표 기본자료 Export"
+    }
+  ]
+}

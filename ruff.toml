@@ -1,0 +1,14 @@
+line-length = 100
+
+[lint]
+select = ["E", "F", "I", "C90", "PLR0913"]
+
+[lint.isort]
+known-first-party = ["chart_font", "cli_anything"]
+
+[lint.mccabe]
+max-complexity = 8
+
+[lint.per-file-ignores]
+# 가져온 원본 파일의 형식을 유지한다
+"plugins/ssinv/cli/cli_anything/korea_trade/utils/repl_skin.py" = ["ALL"]
