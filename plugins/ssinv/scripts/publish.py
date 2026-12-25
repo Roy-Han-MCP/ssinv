@@ -76,12 +76,10 @@ def list_files(work, patterns):
             if p.is_file() and p.name not in JUNK}
 
 
-def new_folder(parent, name):
-    """같은 이름이 있으면 덮어쓰지 않고 _2, _3을 붙인다."""
+def unused_name(parents, name):
+    """한 곳에라도 같은 이름이 있으면 _2, _3을 붙인다. 원본과 정제본은 이름이 같아야 한다."""
     candidates = [name] + [f"{name}_{n}" for n in range(2, 100)]
-    target = next(parent / c for c in candidates if not (parent / c).exists())
-    target.mkdir()
-    return target
+    return next(c for c in candidates if not any((p / c).exists() for p in parents))
 
 
 def digest(path):
@@ -106,7 +104,8 @@ def copy_file(source, target, work, clean):
 
 
 def publish(work, files, parent, name, clean):
-    target = new_folder(parent, name)
+    target = parent / name
+    target.mkdir()
     for path in sorted(files):
         copy_file(path, target / path.relative_to(work), work, clean)
     if clean:
@@ -134,12 +133,14 @@ def main():
     original, shared = load_targets(work)
     everything = list_files(work, ["**/*"])
     stop_on_secrets(everything)
+    refined = shared / "종목"
+    refined.mkdir(exist_ok=True)
+    name = unused_name([original, refined], args.name)
     if args.only != "shared":
-        publish(work, everything, original, args.name, clean=False)
+        publish(work, everything, original, name, clean=False)
     if args.only != "original":
-        (shared / "종목").mkdir(exist_ok=True)
-        publish(work, list_files(work, SHARED) - list_files(work, NOT_SHARED), shared / "종목",
-                args.name, clean=True)
+        publish(work, list_files(work, SHARED) - list_files(work, NOT_SHARED), refined, name,
+                clean=True)
     print("동기화 폴더에 복사함. 업로드가 끝났는지는 Drive 앱에서 확인하세요.")
 
 
