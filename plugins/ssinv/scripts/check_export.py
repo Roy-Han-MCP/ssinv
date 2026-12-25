@@ -12,6 +12,7 @@ import csv
 import json
 import re
 import sys
+from datetime import date, timedelta
 from pathlib import Path
 
 FILES = ["00_범위.md", "00_동인형패키지.json", "README.md", "발표본/목차.md", "발표본/기본자료.md",
@@ -28,6 +29,8 @@ ACCOUNTS = {"매출": "ifrs-full_Revenue", "영업이익": "dart_OperatingIncome
             "순이익": "ifrs-full_ProfitLoss"}
 QUARTERS = ["11013", "11012", "11014", "11011"]
 BROKER_COLUMNS = ("증권사", "발행처", "발행기관", "기관")
+REPORT_DATE_COLUMNS = ("작성일", "발행일")
+NOT_BROKERS = ("IR협의회",)
 OPINION = re.compile(r"목표주가\D{0,6}\d|적극 매수|매수 추천|저평가|고평가|유망|매력적")
 SOURCE_ID = re.compile(r"(?<![\w-])(?:D|C|W|IR|F|R|N|V)\d{2}(?!\w)")
 
@@ -141,12 +144,26 @@ def check_income(responses, text):
            "; ".join([f"{len(values)}개 중 불일치 {len(missing)}개", *missing]))
 
 
+def recent_brokers(work, rows):
+    """기준일 앞 12개월에 리포트를 낸 증권사. 증권사가 아닌 기관은 빼고 센다."""
+    package = work / "00_동인형패키지.json"
+    if not package.exists():
+        return set()
+    as_of = date.fromisoformat(json.loads(package.read_text(encoding="utf-8"))["as_of"])
+    since = (as_of - timedelta(days=365)).isoformat()
+    name = next((c for c in BROKER_COLUMNS if rows and c in rows[0]), None)
+    day = next((c for c in REPORT_DATE_COLUMNS if rows and c in rows[0]), None)
+    if not name or not day:
+        return set()
+    return {r[name] for r in rows if r[name] and r[day] >= since
+            and not any(word in r[name] for word in NOT_BROKERS)}
+
+
 def check_reports(work):
     rows = read_csv(work / "근거/리포트_추출표.csv")
     report(len(rows) >= 10, "리포트 추출표", f"{len(rows)}행 (기준 10)")
-    column = next((c for c in BROKER_COLUMNS if rows and c in rows[0]), None)
-    brokers = {r[column] for r in rows if column and r[column]}
-    report(len(brokers) >= BROKERS, "증권사 수", f"{len(brokers)}곳 (목표 {BROKERS}): "
+    brokers = recent_brokers(work, rows)
+    report(len(brokers) >= BROKERS, "최근 12개월 증권사", f"{len(brokers)}곳 (목표 {BROKERS}): "
            + ", ".join(sorted(brokers)), "주의")
     locks = sorted((work / "모델").glob("초안잠금*.md"))
     report(bool(locks), "초안 잠금", locks[0].name if locks else "없음")

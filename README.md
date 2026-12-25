@@ -63,6 +63,7 @@ Claude Code에서 차례로 입력합니다.
 - **증권사 리포트는 자동 수집을 막지 않는 곳에서만 받습니다.** 그래서 적게 모일 수 있습니다. 이미 끝난 종목은 PDF를
   공유 폴더에 넣은 뒤 `/ssinv:export 회사명 리포트 추가`를 입력하면 결과에 반영합니다.
 - 구글 트렌드는 유료 도구 `treg`가 있는 회원만 됩니다.
-- 0.2.0은 스크립트와 설치를 macOS에서 시험했습니다. 전체 과정을 처음부터 끝까지 돌리는 시험과 Windows 시험은 아직입니다.
+- 전체 과정은 macOS에서 제조업(S형) 한 종목으로 시험했습니다. 바이오(P), 브랜드(B) 같은 다른 유형과 Windows는 아직 시험하지 않았습니다.
+- 회사 사이트가 자동 접속을 막으면 그 자료는 비어 있습니다. 보고에 나온 주소에서 직접 받아 안내된 폴더에 넣으세요.
 - `plugins/ssinv/cli/cli_anything/korea_trade/utils/repl_skin.py`는
   [CLI-Anything](https://github.com/HKUDS/CLI-Anything)의 파일이며 Apache-2.0 라이선스를 따릅니다(같은 폴더에 동봉).
