@@ -5,7 +5,8 @@
 
 사용: uv run publish.py <종목 폴더> --name 회사명_YYYYMMDD
 원본: 전체 파일. 본인만 보는 폴더에 둔다.
-정제본: SHARED에 적은 파일만. 리포트 원본, 받은 웹 페이지, 모델, 메모는 넣지 않는다.
+정제본: SHARED에 적은 파일만 공유 폴더의 종목/ 아래에 둔다.
+리포트 원본, 받은 웹 페이지, 모델, 메모는 넣지 않는다.
 """
 import argparse
 import csv
@@ -135,7 +136,8 @@ def main():
     if args.only != "shared":
         publish(work, everything, original, args.name, clean=False)
     if args.only != "original":
-        publish(work, list_files(work, SHARED) - list_files(work, NOT_SHARED), shared,
+        (shared / "종목").mkdir(exist_ok=True)
+        publish(work, list_files(work, SHARED) - list_files(work, NOT_SHARED), shared / "종목",
                 args.name, clean=True)
     print("동기화 폴더에 복사함. 업로드가 끝났는지는 Drive 앱에서 확인하세요.")
 

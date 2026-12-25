@@ -70,10 +70,10 @@ uvx --from "${CLAUDE_PLUGIN_ROOT}/cli" cli-anything-korea-trade --json monthly f
 |---|---|---|
 | `work_dir` | 작업 폴더. 아래에 `종목/<회사명>/`이 생긴다 | Drive 밖 |
 | `original_dir` | 원본을 둘 Drive 폴더 | **본인만 볼 수 있어야 한다** |
-| `shared_dir` | 정제본을 둘 Drive 폴더 | 스터디 공유 폴더. 원본 폴더를 이 안에 두지 않는다 |
+| `shared_dir` | 스터디 공유자료 폴더. `리포트/`와 `종목/`이 바로 아래에 있다 | 원본 폴더를 이 안에 두지 않는다. 정제본을 저장하려면 편집 권한이 필요하다 |
 
 - 동기화 폴더에서는 공유 상태가 보이지 않는다. 원본 폴더를 아무에게도 공유하지 않았는지 회원에게 확인받는다.
-  원본에는 증권사 리포트가 들어가므로 공유하면 안 된다.
+  작업 중 받은 자료와 메모가 모두 들어가므로 공유하면 안 된다.
 - 다른 사람이 만든 공유 폴더는 Drive 웹에서 "바로가기 추가 → 내 드라이브"를 해야 컴퓨터에 보인다.
 - 폴더의 공유 설정은 바꾸지 않는다. 필요하면 회원이 Drive에서 직접 한다.
 
@@ -83,7 +83,7 @@ uvx --from "${CLAUDE_PLUGIN_ROOT}/cli" cli-anything-korea-trade --json monthly f
 {
   "work_dir": "/절대/경로/투자스터디",
   "original_dir": "/절대/경로/내 드라이브/종목 원본",
-  "shared_dir": "/절대/경로/내 드라이브/스터디 공유"
+  "shared_dir": "/절대/경로/내 드라이브/스터디 공유자료"
 }
 ```
 
@@ -96,4 +96,4 @@ uvx --from "${CLAUDE_PLUGIN_ROOT}/cli" cli-anything-korea-trade --json monthly f
 
 ## 5. 마침
 
-세 폴더가 있는지 확인한 뒤 결과를 표로 보여 주고, `/ssinv:export 회사명`으로 시작하면 된다고 알린다.
+세 폴더가 있는지, `shared_dir` 아래에 `리포트/`와 `종목/`이 보이는지 확인한 뒤 결과를 표로 보여 주고, `/ssinv:export 회사명`으로 시작하면 된다고 알린다.
